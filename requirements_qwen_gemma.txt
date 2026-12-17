@@ -1,0 +1,11 @@
+# Qwen2.5-VL / Gemma3 environment: visual feature extraction, training, and captioning and evaluation with these backbones.
+# Python 3.10. Install PyTorch first (CUDA build of your choice), e.g. torch==2.6.0 torchvision==0.21.0
+transformers==5.3.0
+accelerate==1.13.0
+timm==0.5.4
+h5py==3.16.0
+numpy==2.2.6
+pandas==2.3.3
+PyYAML==6.0.3
+tqdm==4.67.3
+pycocoevalcap==1.2

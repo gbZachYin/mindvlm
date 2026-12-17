@@ -1,0 +1,14 @@
+# Main environment: data preparation, training, and LLaVA captioning and evaluation.
+# Python 3.10. Install PyTorch first (CUDA build of your choice), e.g. torch==2.2.2 torchvision==0.17.2,
+# and optionally FlashAttention-2 for LLaVA: pip install flash-attn==2.5.6 --no-build-isolation
+transformers==4.44.2
+accelerate==1.10.1
+sentencepiece==0.2.0
+timm==0.5.4
+h5py==3.11.0
+numpy==1.24.4
+pandas==2.2.2
+PyYAML==6.0.3
+tqdm==4.67.1
+pycocoevalcap==1.2
+wandb==0.17.7
